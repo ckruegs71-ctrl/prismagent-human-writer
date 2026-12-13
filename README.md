@@ -4,7 +4,7 @@ A free editing skill for Claude, Claude Code, Cowork, and Codex. Give it a draft
 
 ## Download
 
-**[Download Human Writer v2.0.1 (ZIP)](https://github.com/ckruegs71-ctrl/prismagent-human-writer/raw/main/download/PrismAgent-Human-Writer-v2.0.1.zip)**
+**[Download Human Writer v2.3.0 (ZIP)](https://github.com/ckruegs71-ctrl/prismagent-human-writer/raw/main/download/PrismAgent-Human-Writer-v2.3.0.zip)**
 
 The ZIP holds one `human-writer` folder with `SKILL.md` inside. Keep that structure when you install it.
 
@@ -30,6 +30,8 @@ Add two or three short samples of your own writing if you want a closer match to
 - **Edit:** tightens the draft and keeps every fact, number, date, link, and call to action.
 - **Audit:** quotes the weak passages and says what to change, without rewriting the whole piece.
 - **Match your voice:** works from your samples, not a fixed persona.
+- **Check the shape:** `scripts/ai_shape.py` catches the post shapes a word list misses: question openers, ladders of one-line orders, "name the person who...", "not just X but Y", closing engagement questions, "Start with..." openers, "before a customer sees it" tails, and regulations quoted in a sales post. `references/structural-shapes.md` explains each one, with sources.
+- **Clean hidden characters:** `scripts/clean_text.py` strips zero-width and other invisible characters from finished text and reports what it removed.
 
 It will not invent customers, results, statistics, or stories to make a draft sound vivid. It does not score text as human or AI, and it does not promise to get past AI detectors.
 
@@ -39,4 +41,4 @@ PrismAgent Solutions builds AI automation for small businesses. See what else we
 
 ## Credits and license
 
-Human Writer draws on MIT-licensed work by Peter Yang (no-ai-slop), Siqi Chen (humanizer), and Jake Schincariol (li-human), and on the StoryScope research paper by Russell, Rajendhran, Pham, Iyyer, and Wieting. None of them endorse this resource. Details are in [CREDITS.md](human-writer/CREDITS.md). Released under the [MIT license](LICENSE).
+Human Writer draws on MIT-licensed work by Peter Yang (no-ai-slop), Siqi Chen (humanizer), Jake Schincariol (li-human), and Guillaume Meyer (watermarks-remover), and on the StoryScope research paper by Russell, Rajendhran, Pham, Iyyer, and Wieting. None of them endorse this resource. Details are in [CREDITS.md](human-writer/CREDITS.md). Released under the [MIT license](LICENSE).

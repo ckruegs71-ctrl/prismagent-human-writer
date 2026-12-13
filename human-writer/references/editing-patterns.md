@@ -14,6 +14,11 @@ These are editorial checks, not AI-authorship signals. Use only those that affec
 | Synonym cycling | Is the same service renamed every paragraph? | Use a consistent term when it improves comprehension. |
 | Repetitive structure | Does every paragraph use the same setup, reveal, and takeaway? | Combine duplicate thoughts and follow the argument. Do not impose random variation. |
 | Stage directions | Is “let's dive in” or “here's what you need to know” delaying the point? | Cut it when expendable; preserve an intentional spoken transition. |
+| Fake reveal | Does “here's the thing nobody tells you,” “the truth is,” “here's the kicker,” “what most people don't realize,” or “that's the part most people skip” promise a secret, then deliver an ordinary fact? | Readers and listeners know these setups from radio and social ads and hear them as canned. Delete the setup and state the fact. If the line also claims what “most people” or “most owners” do, keep that claim only with a supplied source. |
+| Honesty marker | Does “one honest thing,” “to be honest,” or “let's be real” present the next sentence as more truthful than the rest? | Cut the marker and keep the statement. Keep an “honestly” that is clearly the speaker's own voice (example 6). |
+| Slogan ending | Does a paragraph end on a short aphorism, such as “Writing is easy now. Checking is the job.”, that restates what came before? | End on the last concrete point. Keep an aphorism only when the author supplied it. |
+| Negation run | Does “not X, not Y, not Z” stack denials for rhythm? | Say the distinction once in plain words. Keep a list of exclusions when each item is a real condition. |
+| Label, contrast, tack-on | Does a sentence open with “It's a…” or “This is a…” to name what something is, add “not X” to say what it isn't, then tack on an unrelated rule with “and…”? Example: “It's a prep list, not legal advice, and the firm approves the wording.” | Readers hear the label-plus-disclaimer setup and the stapled-on approval clause as a machine covering its bases. Turn it into a plain instruction about what to do: “Keep it to a packing list for the first meeting, and get the firm's sign-off on the wording.” The point stays the same, but it reads as advice from a person. |
 | Manufactured emotion | Is a memory, fear, or victory being added only to create personality? | Use the author's supplied experience or leave it out. |
 | Over-explanation | Does the next sentence repeat what an example already shows? | Keep necessary explanation; remove redundant interpretation. |
 | Generic ending | Does the final line introduce a useful next step? | End on the actual point or intended action, not a manufactured life lesson. |
@@ -25,7 +30,7 @@ These are editorial checks, not AI-authorship signals. Use only those that affec
 
 - **Email:** make the request, deadline, and next action easy to find. Preserve courtesy when it serves the relationship.
 - **LinkedIn or Instagram:** keep the writer's actual point of view. Avoid adding a founder story, income claim, or customer anecdote that was never supplied.
-- **Video script:** read for speakable phrasing. Fragments and conversational transitions can be useful.
+- **Video script:** read for speakable phrasing. Fragments and conversational transitions can be useful, but transitions borrowed from ad copy cannot (see Fake reveal). Read each transition aloud and ask whether this speaker would say it to one person across a table.
 - **Article or documentation:** preserve structure, terminology, citations, and necessary qualifications. Do not turn technical documentation into a personal essay.
 - **Fiction:** distinguish line editing from developmental editing. Consult the research reference before applying narrative-specific observations.
 

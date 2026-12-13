@@ -5,7 +5,7 @@
 
 Use Human Writer to edit emails, LinkedIn posts, articles, video scripts, and fiction. It looks beyond a list of banned words: the emphasis is on what the text says, how it is organized, and what the reader needs.
 
-Version 2.0.1 · October 25, 2026
+Version 2.1.0 · October 29, 2026
 
 ## Try it first
 
@@ -35,6 +35,12 @@ Extract `human-writer` into your personal `~/.agents/skills/` directory or the p
 
 Attach `SKILL.md` to your chat and ask the assistant to follow its editing instructions for the supplied draft. For fiction, also attach `references/research-findings.md`. This is a session-level instruction workflow, not a claim that a slash command has been installed.
 
+## New in version 2.1
+
+- **Hidden-character cleanup:** optional local scripts find and strip zero-width characters, Unicode tag characters and other invisible carriers, while keeping the joiners emoji and many languages need.
+- **Phrase audit:** flags stock AI phrasing, including fake reveals such as "here's the thing nobody tells you," honesty markers, and unsourced "most people" claims.
+- **Watermark limits:** what a cleaner can and cannot remove, and why no tool can promise "undetectable." The skill works without Python; the scripts are an extra.
+
 ## New in version 2
 
 - **Edit:** improve the draft while keeping its meaning and voice.
@@ -60,7 +66,7 @@ Read [the findings and examples](references/research-findings.md) or [before-and
 
 ## About this resource
 
-Combined editing instructions and original examples prepared for PrismAgent Solutions, with guidance adapted from credited open-source writing skills. See [credits and notices](CREDITS.md). Research credit: Jenna Russell, Rishanth Rajendhran, Chau Minh Pham, Mohit Iyyer, and John Wieting, *StoryScope: Investigating idiosyncrasies in AI fiction*, arXiv:2604.03136v6 (August 10, 2026). The authors and their institutions do not endorse this skill. No research code or source stories are required to use it. The skill contains no executable scripts, account connections, or tracking code.
+Combined editing instructions and original examples prepared for PrismAgent Solutions, with guidance adapted from credited open-source writing skills. See [credits and notices](CREDITS.md). Research credit: Jenna Russell, Rishanth Rajendhran, Chau Minh Pham, Mohit Iyyer, and John Wieting, *StoryScope: Investigating idiosyncrasies in AI fiction*, arXiv:2604.03136v6 (August 10, 2026). The authors and their institutions do not endorse this skill. No research code or source stories are required to use it. The skill contains no account connections or tracking code. Its optional Python scripts use only the standard library, run on your own computer, and never touch the network.
 
 Want help making your team's recurring writing work more consistent? Contact **PrismAgent Solutions** at [prismagentsolutions.com](https://prismagentsolutions.com).
 
