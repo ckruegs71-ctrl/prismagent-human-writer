@@ -96,7 +96,7 @@ Don't "fix" these, and don't add errors to look human:
 Run this after the checker passes. Every answer should be yes. Any no means rewrite the whole piece, not one sentence. A template with one sentence changed is still a template.
 
 1. Does the first line give this reader something specific, in words a customer would use, instead of a generic question?
-2. Could only this business have written it? Is there at least one real detail: a rule, number, place or named situation?
+2. Could only this business have written it? Is there at least one real detail: a real task, number, place or named situation?
 3. Read aloud, does it sound like one person talking to another, with contractions? (Ogilvy: "Write the way you talk. Naturally." GOV.UK: "Write conversationally.")
 4. Does it explain why, instead of ordering the reader through steps?
 5. Does it meet the reader where they are? Schwartz's awareness levels run from unaware of the problem to ready to buy.
@@ -105,6 +105,8 @@ Run this after the checker passes. Every answer should be yes. Any no means rewr
 8. Does it end without a moral, summary or universal truth?
 9. Is it warm and moderately enthusiastic, without hype or assumed excitement? (NN/g tone research. Shopify lists "Assume merchants are excited or celebrating" under what not to do.)
 10. Does its skeleton differ from the posts around it? Atlassian: "Once may amuse, but a dozen times may annoy."
+11. Does every line stay inside what you actually know about the reader? No line assumes how their business runs a process ("the supervisor who ran the job signs off"), and no line promises a perfect result ("flawlessly", "every time").
+12. Did the first line, the CTA and any wording the requester supplied get the same scrutiny as the body? When one line is flagged, look for the same problem everywhere else in the piece before handing it back.
 
 ## Sources
 
