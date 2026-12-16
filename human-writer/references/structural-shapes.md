@@ -72,7 +72,7 @@ S4 is about social posts. In one-to-one email, a real question helps: Boomerang'
 ## Lines a reader caught by eye (C rules, December 2026)
 
 Every check above passed these. A reader who spots AI copy on sight rejected each one in a
-pair of LinkedIn posts. `scripts/ai_shape.py` now fails all five.
+pair of LinkedIn posts, and C6 in a live Facebook post. `scripts/ai_shape.py` now fails all six.
 
 | Rule | Rejected line | What to write instead |
 |---|---|---|
@@ -81,6 +81,7 @@ pair of LinkedIn posts. `scripts/ai_shape.py` now fails all five.
 | C3 "nobody asked" | "Those hours count, even though nobody asked for them." | Cut it. It explains a rule instead of selling anything |
 | C4 department possessive | "Microsoft Support's page" | "Microsoft's support page" |
 | C5 regulation in a post | "The Labor Department's hours-worked rules at 29 CFR Part 785 say, in section 785.1: ..." | Posts and ads sell the problem and what you build for it. The article keeps the sources. The reader's words: "we are trying to sell our product, not showing them we know labor laws." Social only; articles may cite |
+| C6 the job "on you" | "Some I-9s come with an expiration date, and catching it is on you." | Say who does what, the way people talk: "You have to catch it." The reader's words: "nobody says 'is on you' in real life." Same family: "the onus is on", "the ball is in your court", "the buck stops with you". Every format |
 
 ## What is not a tell
 

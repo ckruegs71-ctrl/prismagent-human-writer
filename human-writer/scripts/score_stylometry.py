@@ -149,6 +149,7 @@ AI_PHRASE_PATTERNS: tuple[tuple[str, str, float], ...] = (
     ),
     (r"\bthe\s+part\s+(?:most\s+people|nobody|everyone)\s+(?:skips?|misses?)\b", "fake reveal (the part most people skip)", 1.1),
     (r"\b(?:one\s+honest\s+thing|to\s+be\s+(?:honest|frank)|let['’]?s\s+be\s+(?:honest|real))\b", "honesty marker", 1.0),
+    (r"(?:\b(?:is|falls?|rests?)|['’]s)\s+(?:squarely\s+|all\s+)?on\s+you\b|\bthe\s+onus\s+is\b", "burden line (is on you)", 1.2),
 )
 
 RE_SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(\[])")

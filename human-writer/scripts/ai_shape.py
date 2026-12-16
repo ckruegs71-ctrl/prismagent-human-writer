@@ -126,6 +126,15 @@ _REG_CITE = re.compile(
     r"\bpart \d{3}\b|\bhandbook for employers\b|\bM-274\b|"
     r"\b(?:USCIS|IRS|OSHA|FTC|EEOC|DOL|CFPB|HUD|Department of Labor|Labor Department|"
     r"Federal Register)\b[^.\n]{0,80}(?:says|states|requires|reads|:)\s*[\"“])")
+# C6. Putting the job "on you": "Some I-9s come with an expiration date, and catching it is
+# on you." Nobody talks like that. Say who does what: "You have to catch it." Same family:
+# "the onus is on", "the ball is in your court", "the buck stops with you". Every format.
+_ON_YOU = re.compile(
+    r"(?i)(?:\b(?:is|are|falls?|rests?|lands?|sits?)|['’]s)\s+(?:squarely\s+|entirely\s+|all\s+|really\s+)?"
+    r"on\s+(?:you|your\s+shoulders)\b|"
+    r"(?:\b(?:is|are|falls?|rests?|lands?)|['’]s)\s+(?:squarely\s+|entirely\s+)?on\s+(?:the\s+)?"
+    r"(?:employer|owner|business\s+owner|manager)s?(?=\s*(?:[.,;:!?]|$|to\b))|"
+    r"\bthe\s+onus\b|\bball['’]?s?\s+(?:is\s+)?in\s+your\s+court\b|\bbuck\s+stops\s+with\s+you\b")
 
 
 
@@ -256,14 +265,15 @@ def check_post(text, long_form=False):
         if m:
             out.append((rule, "%s: %r" % (label, clean[max(0, m.start() - 20):m.end() + 30].strip())))
 
-    # C1-C5. Reader-flagged lines, December 2026.
+    # C1-C6. Reader-flagged lines, December 2026.
     starts = [s for s in _sentences(" ".join(lines)) if _START_WITH.match(s)]
     if starts and (not long_form or len(starts) >= 2):
         out.append(("C1-start-with", "coaching opener 'Start with...': %r" % starts[0][:80]))
     for rule, rx, label in (
             ("C2-sees-it-tail", _SEES_IT, "'before a customer sees it' tail"),
             ("C3-nobody-asked", _NOBODY_ASKED, "'even though nobody asked' line"),
-            ("C4-department-possessive", _DEPT_POSSESSIVE, "department as possessive")):
+            ("C4-department-possessive", _DEPT_POSSESSIVE, "department as possessive"),
+            ("C6-on-you", _ON_YOU, "'is on you' burden line")):
         m = rx.search(clean)
         if m:
             out.append((rule, "%s: %r" % (label, clean[max(0, m.start() - 20):m.end() + 20].strip())))
