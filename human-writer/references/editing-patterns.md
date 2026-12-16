@@ -11,6 +11,10 @@ These are editorial checks, not AI-authorship signals. Use only those that affec
 | Forced triad | Are three items distinct and necessary? | Keep useful lists of three. Remove redundant items without inventing a fourth to break a pattern. |
 | Vague attribution | Who says “experts agree”? | Use an existing source, ask for one, or flag the claim. Never create a citation. |
 | Pseudo-analysis | Does a phrase such as “highlighting its importance” explain anything? | State a supported consequence or cut the empty commentary. |
+| Broader-trend claim | Does a small fact get tied to a big story, such as a new shop “reflecting the city's broader shift”? | Keep the fact and its real consequence. Cut the trend unless a supplied source supports it. |
+| Importance announcement | Does “that distinction matters” or “here's why this matters” announce weight instead of showing it? | Show the consequence; the reader can judge the weight. |
+| Corrective framing | Does a line warn that something “should be treated as X rather than Y” or “does not by itself establish” a point? | Say what is known. Keep a warning only when the reader needs it to act safely. |
+| Punctuation monotony | Under a no-em-dash style, is every sentence the same length and built only from commas and periods? | Use the mark the thought calls for and let length vary with the thought. Do not add errors. |
 | Synonym cycling | Is the same service renamed every paragraph? | Use a consistent term when it improves comprehension. |
 | Repetitive structure | Does every paragraph use the same setup, reveal, and takeaway? | Combine duplicate thoughts and follow the argument. Do not impose random variation. |
 | Stage directions | Is “let's dive in” or “here's what you need to know” delaying the point? | Cut it when expendable; preserve an intentional spoken transition. |

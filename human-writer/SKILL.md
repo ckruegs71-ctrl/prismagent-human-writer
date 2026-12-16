@@ -3,7 +3,7 @@ name: human-writer
 description: Edit or audit stiff, generic, or over-explained prose while preserving meaning and the author's voice, and strip hidden Unicode characters from finished text. Use for emails, posts, articles, scripts, and fiction; not for authorship detection.
 metadata:
   author: PrismAgent Solutions
-  version: "2.4.0"
+  version: "2.5.0"
 ---
 
 # Human Writer
@@ -38,11 +38,11 @@ If voice matching matters, use [voice-profile.md](references/voice-profile.md). 
 
 Read [editing-patterns.md](references/editing-patterns.md) when a draft needs a detailed review. Start with what the reader needs, then edit sentences.
 
-Remove generic framing, repeated explanations, unsupported importance claims, ceremonial transitions, empty contrasts, and conclusions that only repeat the point. Cut fake reveals such as “here's the thing nobody tells you” or “the truth is,” honesty markers such as “one honest thing,” and slogan endings that restate the paragraph; ad copy has worn these setups out, and readers hear them as canned. Prefer clear actions and supported specifics. Treat suspect phrases as prompts to examine meaning, never as an automatic replacement dictionary.
+Remove generic framing, repeated explanations, unsupported importance claims, ceremonial transitions, empty contrasts, and conclusions that only repeat the point. Cut fake reveals such as “here's the thing nobody tells you” or “the truth is,” honesty markers such as “one honest thing,” and slogan endings that restate the paragraph; ad copy has worn these setups out, and readers hear them as canned. Prefer clear actions and supported specifics. Treat suspect phrases as prompts to examine meaning, never as an automatic replacement dictionary. [wikipedia-signs.md](references/wikipedia-signs.md) digests the current Wikipedia "Signs of AI writing" guide for business writing: inflated links to broader trends ("reflects a broader shift"), importance announcements ("that distinction matters"), the 2026 AI vocabulary ("quietly", "steady"), and mid-2026 corrective framings ("should be treated as X rather than Y"). Words on those lists count when several appear together; one use proves nothing, and a synonym is not suspect.
 
 Preserve useful headings, parallel lists, deliberate repetition, legitimate comparisons, and clear conclusions. Let paragraph and sentence length follow the thought. Do not add errors, slang, random asymmetry, or artificial ambiguity to look human.
 
-Punctuation is a style choice. Respect a requested no-em-dash house style in newly written prose by restructuring sentences; preserve exact quotations, identifiers, and meaningful ranges. Otherwise, do not remove punctuation merely because a source calls it an AI tell. Preserve meaningful Unicode, including joiners used in languages and emoji. Hidden characters are handled by the cleanup pass below; invisible characters do not prove AI authorship.
+Punctuation is a style choice. Respect a requested no-em-dash house style in newly written prose by restructuring sentences; preserve exact quotations, identifiers, and meaningful ranges. Otherwise, do not remove punctuation merely because a source calls it an AI tell. Newer models avoid em dashes and fall back on commas and periods in sentences of nearly the same length, which is now its own tell; under a no-em-dash style, let a colon, a question, parentheses or a semicolon appear where the thought calls for one, and let sentence length follow the thought. Preserve meaningful Unicode, including joiners used in languages and emoji. Hidden characters are handled by the cleanup pass below; invisible characters do not prove AI authorship.
 
 **Business and informational writing:** lead with useful information, the reader's relevant problem, or the requested action. Keep deadlines, steps, exceptions, and the call to action clear. Translate jargon only when doing so preserves technical meaning. Concrete benefits can involve time, money, reliability, or convenience; do not invent a financial return. Remove a generic engagement question only if it is expendable, not when it is the user's intended action.
 

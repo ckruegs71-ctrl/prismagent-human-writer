@@ -150,6 +150,82 @@ AI_PHRASE_PATTERNS: tuple[tuple[str, str, float], ...] = (
     (r"\bthe\s+part\s+(?:most\s+people|nobody|everyone)\s+(?:skips?|misses?)\b", "fake reveal (the part most people skip)", 1.1),
     (r"\b(?:one\s+honest\s+thing|to\s+be\s+(?:honest|frank)|let['’]?s\s+be\s+(?:honest|real))\b", "honesty marker", 1.0),
     (r"(?:\b(?:is|falls?|rests?)|['’]s)\s+(?:squarely\s+|all\s+)?on\s+you\b|\bthe\s+onus\s+is\b", "burden line (is on you)", 1.2),
+    # Synced from Wikipedia "Signs of AI writing" (WP:AIVOCAB, WP:AILEGACY, WP:AINOCOPULA,
+    # corrective framings, collaborative communication), revision 1391844861, 2026-12-16.
+    # See references/wikipedia-signs.md. Single common words carry low weights: they
+    # matter in clusters, and a synonym is not a tell (the guide says take it literally).
+    (
+        r"\b(?:quietly|steadily|steady|dependable|universally|echo(?:es|ed|ing)|"
+        r"prioriti[sz](?:e|es|ed|ing)|multifaceted|foster(?:s|ed|ing)?)\b",
+        "2026 AI vocabulary (quietly/steady/foster)",
+        0.5,
+    ),
+    (r"\b(?:practical|matters|clearer)\b", "common 2026 AI word (practical/matters): suspect in clusters", 0.25),
+    (r"\b(?:reflects?|reflecting)\s+(?:a\s+|the\s+)?broader\b", "broader-trend claim (reflects broader)", 1.0),
+    (
+        r"\b(?:part\s+of|amid)\s+a\s+(?:broader|wider|larger)\s+(?:movement|trend|shift|push)\b",
+        "broader-trend claim (part of a broader shift)",
+        1.0,
+    ),
+    (
+        r"\b(?:represents?|represented|marks?|marked|signals?)\s+a\s+(?:significant\s+|major\s+|broader\s+)?shift\b",
+        "broader-trend claim (marks a shift)",
+        1.0,
+    ),
+    (r"\bsetting\s+the\s+stage\s+for\b|\bpaving\s+the\s+way\s+for\b", "setting the stage for", 0.9),
+    (
+        r"\bevolving\s+landscape\b|\bkey\s+turning\s+point\b|\bindelible\s+mark\b|\bfocal\s+point\b|"
+        r"\bdeeply\s+rooted\b|\bforms?\s+part\s+of\s+the\s+wider\b|\benduring\s+legacy\b",
+        "significance cliche (evolving landscape/deeply rooted)",
+        0.9,
+    ),
+    (
+        r"\b(?:distinction|difference)\s+(?:matters|is\s+important)\b|\bwhy\s+this\s+matters\b|"
+        r"\bhere['’]?s\s+why\s+(?:it|that|this)\s+matters\b",
+        "importance announcement (that distinction matters)",
+        0.9,
+    ),
+    (
+        r"\b(?:highlighting|emphasizing|fostering|cultivating|encompassing)\s+(?:the|a|its|their|how)\b|"
+        r"\bcontributing\s+to\s+(?:the|a|its)\b",
+        "shallow -ing analysis (highlighting/contributing to)",
+        0.8,
+    ),
+    (r"\bvaluable\s+insights?\b", "valuable insights", 0.9),
+    (r"\bresonates?\s+with\b|\baligns?\s+with\b", "align/resonate with", 0.4),
+    (r"\b(?:serves?|functions?|operates?)\s+as\s+(?:a|an|the)\b", "copula avoidance (serves as a)", 0.6),
+    (
+        r"\b(?:industry\s+reports|experts\s+(?:agree|argue|say)|observers\s+have|"
+        r"some\s+critics\s+argue|studies\s+(?:show|suggest))\b",
+        "vague attribution (experts say/studies show)",
+        1.0,
+    ),
+    (r"\bdespite\s+(?:these|its|the|their)\s+challenges\b|\bfuture\s+outlook\b", "outline conclusion (despite these challenges)", 1.0),
+    (
+        r"\b(?:maintains?|has)\s+(?:an?\s+)?(?:active|strong)\s+(?:social\s+media|digital|online)\s+presence\b",
+        "online presence cliche",
+        1.0,
+    ),
+    (
+        r"(?:\bcertainly!|\bof\s+course!|\byou['’]re\s+absolutely\s+right|\blet\s+me\s+know\s+if\b|"
+        r"\bwould\s+you\s+like\s+me\s+to\b|\bis\s+there\s+anything\s+else\b)",
+        "assistant chatter (certainly/let me know if)",
+        1.2,
+    ),
+    (
+        r"\bshould\s+be\s+(?:treated|read|seen|understood|viewed|presented)\s+as\b[^.]{0,80}\brather\s+than\b",
+        "corrective framing (should be treated as X rather than Y)",
+        1.2,
+    ),
+    (r"\bdoes\s+not\s+(?:by\s+itself\s+|alone\s+)?(?:establish|prove|confirm)\s+that\b", "corrective framing (does not establish that)", 1.0),
+    (r"\bshould\s+not\s+be\s+confused\s+with\b", "corrective framing (should not be confused with)", 0.7),
+    (
+        r"\bbased\s+on\s+(?:the\s+)?available\s+information\b|\bnot\s+widely\s+(?:available|documented|disclosed)\b|"
+        r"\bspecific\s+details\s+(?:are|remain)\s+(?:limited|scarce)\b",
+        "source-gap disclaimer (based on available information)",
+        1.1,
+    ),
+    (r"(?:^|(?<=[.!?]\s))additionally,", "sentence-opening 'Additionally,'", 0.6),
 )
 
 RE_SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(\[])")
