@@ -135,6 +135,18 @@ _ON_YOU = re.compile(
     r"(?:\b(?:is|are|falls?|rests?|lands?)|['’]s)\s+(?:squarely\s+|entirely\s+)?on\s+(?:the\s+)?"
     r"(?:employer|owner|business\s+owner|manager)s?(?=\s*(?:[.,;:!?]|$|to\b))|"
     r"\bthe\s+onus\b|\bball['’]?s?\s+(?:is\s+)?in\s+your\s+court\b|\bbuck\s+stops\s+with\s+you\b")
+# C7. "Nobody"/"no one" in a social post: "so nobody types them in twice", "questions
+# nobody can answer", "Nobody has to guess". A reader, December 2026: it "screams AI" and "should
+# never be in a post". Hundreds of uses across six months of one brand's posts: a habit, not a phrase. Say what
+# happens instead: "approved hours go straight into payroll." Social only.
+_NOBODY = re.compile(r"(?i)\b(?:nobody|no\s+one|no-one)(?:['’]s)?\b")
+# C8. A tacked-on "instead of...": "so payroll runs smoothly instead of raising questions".
+# The reader: the "instead of" half "is the AI sounding piece". End on the outcome. Social only.
+_INSTEAD_OF = re.compile(r"(?i)\binstead\s+of\b")
+# C9. A one-sentence "That means..." paragraph as the moral: "That means fewer payroll
+# corrections after payday." The reader's version: "Now, the client has fewer payroll corrections
+# after payday." (only for a real build; otherwise state the result plainly). Social only.
+_MEANS_CLOSE = re.compile(r"(?i)^(?:that|this|which|it\s+all)\s+means\b")
 
 
 
@@ -265,7 +277,7 @@ def check_post(text, long_form=False):
         if m:
             out.append((rule, "%s: %r" % (label, clean[max(0, m.start() - 20):m.end() + 30].strip())))
 
-    # C1-C6. Reader-flagged lines, December 2026.
+    # C1-C9. Reader-flagged lines, December 2026.
     starts = [s for s in _sentences(" ".join(lines)) if _START_WITH.match(s)]
     if starts and (not long_form or len(starts) >= 2):
         out.append(("C1-start-with", "coaching opener 'Start with...': %r" % starts[0][:80]))
@@ -283,6 +295,16 @@ def check_post(text, long_form=False):
         if m:
             out.append(("C5-regulation-in-social", "a regulation cited in a social post: %r"
                         % m.group(0)[:80]))
+        # C7-C9. Reader-flagged lines, December 2026.
+        for rule, rx, label in (("C7-nobody", _NOBODY, "'nobody/no one' line"),
+                                ("C8-instead-of", _INSTEAD_OF, "tacked-on 'instead of' contrast")):
+            m = rx.search(clean)
+            if m:
+                out.append((rule, "%s: %r" % (label, clean[max(0, m.start() - 40):m.end() + 30].strip())))
+        for p in paras:
+            if _MEANS_CLOSE.match(p) and len(_sentences(p)) <= 1:
+                out.append(("C9-that-means-close", "a one-line 'That means...' moral: %r" % p[:80]))
+                break
 
     # R6. Summary or moral opening a closing paragraph (or any paragraph in long form).
     targets = paras if long_form else paras[-1:]

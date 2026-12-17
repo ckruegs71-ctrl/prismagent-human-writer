@@ -4,7 +4,7 @@ A free editing skill for Claude, Claude Code, Cowork, and Codex. Give it a draft
 
 ## Download
 
-**[Download Human Writer v2.5.0 (ZIP)](https://github.com/ckruegs71-ctrl/prismagent-human-writer/raw/main/download/PrismAgent-Human-Writer-v2.5.0.zip)**
+**[Download Human Writer v2.6.0 (ZIP)](https://github.com/ckruegs71-ctrl/prismagent-human-writer/raw/main/download/PrismAgent-Human-Writer-v2.6.0.zip)**
 
 The ZIP holds one `human-writer` folder with `SKILL.md` inside. Keep that structure when you install it.
 

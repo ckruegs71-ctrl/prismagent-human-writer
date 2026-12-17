@@ -72,7 +72,7 @@ S4 is about social posts. In one-to-one email, a real question helps: Boomerang'
 ## Lines a reader caught by eye (C rules, December 2026)
 
 Every check above passed these. A reader who spots AI copy on sight rejected each one in a
-pair of LinkedIn posts, and C6 in a live Facebook post. `scripts/ai_shape.py` now fails all six.
+pair of LinkedIn posts, C6 in a live Facebook post, and C7 to C9 in a live LinkedIn post. `scripts/ai_shape.py` now fails all nine.
 
 | Rule | Rejected line | What to write instead |
 |---|---|---|
@@ -82,6 +82,9 @@ pair of LinkedIn posts, and C6 in a live Facebook post. `scripts/ai_shape.py` no
 | C4 department possessive | "Microsoft Support's page" | "Microsoft's support page" |
 | C5 regulation in a post | "The Labor Department's hours-worked rules at 29 CFR Part 785 say, in section 785.1: ..." | Posts and ads sell the problem and what you build for it. The article keeps the sources. The reader's words: "we are trying to sell our product, not showing them we know labor laws." Social only; articles may cite |
 | C6 the job "on you" | "Some I-9s come with an expiration date, and catching it is on you." | Say who does what, the way people talk: "You have to catch it." The reader's words: "nobody says 'is on you' in real life." Same family: "the onus is on", "the ball is in your court", "the buck stops with you". Every format |
+| C7 "nobody" lines | "...so nobody types them in twice." "...questions nobody can answer." | Say what happens: "Approved hours go straight into payroll." The reader: it "should never be in a post." Social only |
+| C8 tacked-on "instead of" | "...so payroll runs smoothly instead of raising questions nobody can answer." | End on the outcome: "...so payroll runs smoothly." The reader called the "instead of" half "the AI sounding piece." Social only |
+| C9 "That means" moral | "That means fewer payroll corrections after payday." | Say the result as something that happened: "Now, the client has fewer payroll corrections after payday." Only for a real build; otherwise state the result plainly. Social only |
 
 ## What is not a tell
 

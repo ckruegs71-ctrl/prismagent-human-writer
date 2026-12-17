@@ -3,7 +3,7 @@ name: human-writer
 description: Edit or audit stiff, generic, or over-explained prose while preserving meaning and the author's voice, and strip hidden Unicode characters from finished text. Use for emails, posts, articles, scripts, and fiction; not for authorship detection.
 metadata:
   author: PrismAgent Solutions
-  version: "2.5.0"
+  version: "2.6.0"
 ---
 
 # Human Writer
@@ -52,7 +52,7 @@ StoryScope studied long fiction. Applying its observations to business writing i
 
 ## Check the shape, not only the words
 
-A post can clear every phrase check and still read as a template. The tells are structural: a question opener, a short order standing alone as a paragraph, a ladder of one-line instructions, "name the person who...", "catching it is on you", "not just X but Y", no contractions, a closing question fishing for comments, a moral at the end. Read [structural-shapes.md](references/structural-shapes.md) before editing social posts, emails or ads. It lists each shape, the evidence for it, what is not a tell, and a ten-question senior copywriter test. Social posts and ads sell the reader's problem and the fix; they don't quote regulations or statutes, which stay in the article.
+A post can clear every phrase check and still read as a template. The tells are structural: a question opener, a short order standing alone as a paragraph, a ladder of one-line instructions, "name the person who...", "catching it is on you", "so nobody types them in twice", a tacked-on "instead of...", a one-line "That means..." moral, "not just X but Y", no contractions, a closing question fishing for comments, a moral at the end. Read [structural-shapes.md](references/structural-shapes.md) before editing social posts, emails or ads. It lists each shape, the evidence for it, what is not a tell, and a ten-question senior copywriter test. Social posts and ads sell the reader's problem and the fix; they don't quote regulations or statutes, which stay in the article.
 
 When a piece fails on shape, rewrite the whole piece from its point and its facts. Changing one sentence leaves the template in place.
 
